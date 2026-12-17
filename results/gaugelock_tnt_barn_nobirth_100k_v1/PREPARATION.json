@@ -1,0 +1,25 @@
+{
+  "schema": "gaugelock.tnt_barn.colmap_to_mvs.v1",
+  "status": "pass",
+  "scene": "Barn",
+  "view_count": 410,
+  "scope": "all 410 views for MonoMVS geometry and reconstruction fitting",
+  "source": "/workspace/data/TanksAndTemples/TNT_GOF/TrainingSet/Barn",
+  "source_model": "/workspace/data/TanksAndTemples/TNT_GOF/TrainingSet/Barn/sparse/0",
+  "source_hashes": {
+    "cameras.bin": "be43aa0a6b447cea8ef58332ab53c59571241754e850ce46a0707e918c119d51",
+    "images.bin": "89bea514e380a41b41956bcd9b4232fb02614ba4dea5222d346f4539ebbead79",
+    "points3D.bin": "3de921c57f5f3cff649dd0f7d6461d839912ed1c443a3612de13c263b2bfaaa2"
+  },
+  "camera_models": [
+    "PINHOLE"
+  ],
+  "global_depth_range": [
+    0.261131702780233,
+    42.82232779299247
+  ],
+  "per_view_depth_min": 0.3263068226065199,
+  "per_view_depth_max": 31.96813305498772,
+  "pairing": "top-30 sparse-COLMAP covisibility; camera-neighbor fallback",
+  "heldout_nvs_claim": false
+}

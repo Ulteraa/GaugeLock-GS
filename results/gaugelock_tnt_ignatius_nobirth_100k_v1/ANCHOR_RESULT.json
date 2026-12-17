@@ -1,0 +1,46 @@
+{
+  "schema": "gaugelock.tnt_ignatius.anchor_preparation.v1",
+  "status": "pass",
+  "scene": "Ignatius",
+  "view_scope": "all 263 views",
+  "foreground": {
+    "source": "MonoMVSNet all-view fused point cloud",
+    "raw_ply": "/workspace/gaugelock_tnt_ignatius_v1/monomvs_all263/Ignatius.ply",
+    "raw_ply_sha256": "b92ec6d50b7fde54bb90241cb788af9bad143db50e9c39b45036e736323792eb",
+    "raw_count": 66766411,
+    "anchor_count": 2108741,
+    "voxel_size_model_units": 0.04131912984036936,
+    "open3d_minimum_voxel_size_model_units": 5.70545580823927e-06,
+    "downsampling_method": "open3d_voxel_average",
+    "outlier_filter_quantile": 0.999,
+    "outlier_count_removed": 2110,
+    "outlier_radius_limit_model_units": 87.60575792066,
+    "estimated_native_spacing_model_units": 0.0006235466457950848,
+    "centers_frozen": true
+  },
+  "background": {
+    "kind": "far-field spherical free/background initialization",
+    "count": 55913,
+    "center_model_units": [
+      -5.3819499015808105,
+      0.7744925618171692,
+      0.7291394472122192
+    ],
+    "radius_model_units": 203.35226350374853,
+    "radius_to_scene_extent": 3.6683577052844263,
+    "point_radius_quantile": 0.995,
+    "point_radius_quantile_model_units": 67.78408783458285,
+    "point_radius_max_model_units": 87.6166412030187,
+    "camera_radius_max_model_units": 9.886526940609437,
+    "longitude_bins": 512,
+    "latitude_bins": 256,
+    "pixel_stride_at_rgb1600": 16,
+    "minimum_support": 2,
+    "centers_trainable": true,
+    "topology_trainable": true,
+    "residual_derived": false
+  },
+  "scene_extent_model_units": 55.43414242586291,
+  "initial_residual_seeding": false,
+  "online_residual_births": false
+}

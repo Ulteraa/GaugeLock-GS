@@ -1,0 +1,35 @@
+{
+  "schema": "gaugelock.tnt.multiscene_transfer_guard.v1",
+  "source_experiment": "Courthouse NoBirth all1106 100K v1",
+  "courthouse_observation": {
+    "formal_status": "fail",
+    "all1106_training_reconstruction_100k": {
+      "psnr_db": 19.720910569248943,
+      "ssim": 0.7777470811851201
+    },
+    "six_contact_view_diagnostic_40k": {
+      "psnr_db": 21.897987884545188,
+      "ssim": 0.7797260383764902
+    },
+    "topology_events": 199,
+    "events_with_clone_or_split": 0,
+    "free_population_initial": 62493,
+    "free_population_final": 62493,
+    "trusted_anchor_count": 2002756,
+    "trusted_centers_bitwise_unchanged": true,
+    "diagnosis": [
+      "MonoMVS extreme points inflated the far-field shell when an absolute maximum radius was used.",
+      "The inflated shell suppressed useful screen-space gradients for the free population.",
+      "The nominal topology schedule therefore ran without any clone or split event."
+    ]
+  },
+  "truck_v1_guards": {
+    "foreground_inlier_quantile": 0.999,
+    "shell_point_radius_quantile": 0.995,
+    "maximum_shell_radius_to_scene_extent": 30.0,
+    "topology_execution_gate_step": 5000,
+    "gate_requirement": "at least one background clone or split event",
+    "residual_births_enabled": false
+  },
+  "metric_scope_note": "All listed PSNR/SSIM values are training-view reconstruction diagnostics, not held-out novel-view synthesis."
+}

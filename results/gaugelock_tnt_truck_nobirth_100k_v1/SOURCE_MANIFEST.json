@@ -1,0 +1,31 @@
+{
+  "schema": "gaugelock.package_source_manifest.v1",
+  "package": "GaugeLock_TnT_Truck_NoBirth100K_v1",
+  "files": {
+    "README.md": "b7367fbe0763fbac2edf893c80e0927b69d11ada5344b7d74d63330f1b0182ea",
+    "SELECTION_EVIDENCE.json": "ea9666909e7883832ff11784824d524bd2a23e8c0ba2d9092ecbcd539d2595f7",
+    "TRANSFER_GUARD_EVIDENCE.json": "2c155d3c54c1e31060d380b964f2f4f66ce19da11307b170aabe0374aab0e43a",
+    "adopt_prepared_assets.py": "4fe989798c76deebedf46f38b124fb747498ba2bde00a5954cfcb36a54549ba4",
+    "anchor_io.py": "8008a2cfe64f39882ec1edf94e7b81166e0b7b18ce94a4bf921493d88bde80d3",
+    "derive_official_runner.py": "4034fec1c39e97d06cbbcfa1da133e6f29bf0c8ce54a1adb39e9e006e3dfbe01",
+    "free_2dgs.py": "4762752b25908e755cb0459faa296aef949f6055b06cc9aa96fc65cf59f7fbf3",
+    "harness_utils.py": "654f98e8633bb1844205aa82843df0c3a70da6904ce716a874696d558a382d1d",
+    "hybrid_render.py": "b676010b922d49293a26ea61c7df705ac94ba0437aa4257b6623271e3cfb4f46",
+    "image_utils.py": "b5b6ee6b339fb4aad6ce1bf7812841247e5ff672d28fecfa2534dc270454b7d0",
+    "install.sh": "676919d42e5e210f12beb7475ff1102abf74909748e6a19ea04ae7cc08f15a98",
+    "make_review.py": "6765e4417c3cc6ee0f5018fa0c321aeae398855486966d23b5de689f867dd0ec",
+    "package_selftest.py": "2b33eb7fd9e914452ec53830b6cb66e3280087e9774875d073fa1f43a078b363",
+    "preflight.py": "8c9b2a874a0c3445b4ae6f7ba85b2e8a1b65cb2e69d27ab498ff27507d7a2066",
+    "prepare_gaugelock_anchors.py": "832713a86d2b547b9914c32065c3f928c31ffe65d5cb8cec8b045d4c63475d36",
+    "prepare_truck_mvs.py": "0efea7a6e2f68190029399a8c87f88b905ae39cf7c59891f7e45e438ccd929d9",
+    "protocol.py": "354ddf52b6e43ac97c689797f967c1e0aa3e3f75a23b41d49261dd29ee27ae46",
+    "run_monomvs_anchors.sh": "0c9f7b53a39633df00a0fafba27552f64eec236832acab9edac701688667376f",
+    "run_prepare.sh": "1ed41c67df671a1b2920df9f18301e2c23c437d4a5df0b0c6122cbb79e42a46f",
+    "run_reconstruction.sh": "75c7aebf5a1905e9c272c062cc12f01dfd7ccb83cdfe126c9b027db167bb1a4d",
+    "tnt_data.py": "b4aaaf5a8c7cda105e5894ee7d6adfb96f2708e2e920f077579a5ab1043dbb2c",
+    "train_reconstruction.py": "63802cae1e2acb2bb997416245f107546e7c220f9ade56db9e298ee65134a8d4",
+    "truck.txt": "d3ac40fba61cde9bb9ed4fc4017920b7ecf081f9caf684181b2e08fc1d446ae5",
+    "verify_manifest.py": "f6d3c265d8e0b5398fedaa5b1a6b48682f15240366b2515e36496a6720f062db",
+    "visibility.py": "3032806ff2ea8305b8ed13ee59476d4dc48b4dcf9ec8fdc590e1038b43bd12ec"
+  }
+}

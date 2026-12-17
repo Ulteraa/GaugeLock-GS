@@ -1,0 +1,64 @@
+# GaugeLock Mip-NeRF 360 Bicycle DenseCOLMAP NoBirth100K v4
+
+This package runs the selected GaugeLock NoBirth 100K protocol on Bicycle using
+an actual COLMAP dense fused point cloud. It does not use MonoMVSNet or Poisson
+mesh vertices.
+
+## Frozen scientific scope
+
+- 194 registered Bicycle images.
+- 169 fit images: sorted-image indices whose zero-based index is not divisible by 8.
+- 25 held-out images: every eighth sorted image.
+- Dense geometry is rebuilt from all 194 official images/cameras with CUDA
+  `pycolmap.undistort_images`, `patch_match_stereo`, and `stereo_fusion`.
+- The selected `dense/fused.ply` centers are locked exactly.
+- Held-out RGB is excluded from GaugeLock optimization and far-field seed
+  creation, but the full-scene sparse/dense COLMAP geometry is transductive.
+  The primary metric is not labelled strict leakage-free NVS.
+- No residual births; movable background topology uses clone/split/prune with a
+  shared 2.5M cap and the frozen 500--50K schedule.
+
+The official RGB/camera data are pinned to Hugging Face dataset
+`nvs-bench/mipnerf360` commit
+`2e0758f7f5d2bf82d5a29c795d3cbfb64af35474`.
+That pinned repository stores its already-downsampled benchmark RGB under
+`bicycle/images/`. Version 4 uses those files directly and does not apply a
+second 25% resize. Sparse intrinsics and 2D observations are scaled to the
+actual downloaded image dimensions before dense reconstruction.
+
+## Requirements
+
+- `/workspace/venvs/gaugelock-gs/bin/python`
+- `/workspace/gaugelock_gs_scan24/gaugelock`
+- Internet access for the pinned CUDA-enabled `pycolmap==3.13.0` wheel
+- One idle GPU for dense preparation and one idle GPU for training
+
+## Install and prepare
+
+```bash
+cd /workspace
+python3 -m zipfile -e \
+  GaugeLock_MipNeRF360_Bicycle_DenseCOLMAP_NoBirth100K_v4.zip \
+  /workspace
+bash /workspace/GaugeLock_MipNeRF360_Bicycle_DenseCOLMAP_NoBirth100K_v4/install.sh
+
+cd /workspace/gaugelock_mipnerf360_bicycle_densecolmap_nobirth_100k_v4
+bash run_prepare.sh 2>&1 | \
+  tee /workspace/logs/gaugelock_mipnerf360_bicycle_densecolmap_nobirth_prepare_v4.log
+```
+
+Dense COLMAP preparation is resumable at the PatchMatchStereo workspace level.
+Do not run it while another training job is using the GPU.
+
+## Train
+
+```bash
+cd /workspace/gaugelock_mipnerf360_bicycle_densecolmap_nobirth_100k_v4
+nohup setsid bash run_reconstruction.sh \
+  > /workspace/logs/gaugelock_mipnerf360_bicycle_densecolmap_nobirth_100k_v4.log \
+  2>&1 < /dev/null &
+echo $! | tee /workspace/logs/gaugelock_mipnerf360_bicycle_densecolmap_nobirth_100k_v4.pid
+tail -F /workspace/logs/gaugelock_mipnerf360_bicycle_densecolmap_nobirth_100k_v4.log
+```
+
+Training automatically resumes from `checkpoints/latest.pt`.

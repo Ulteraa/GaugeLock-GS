@@ -1,0 +1,25 @@
+{
+  "schema": "gaugelock.tnt_truck.colmap_to_mvs.v1",
+  "status": "pass",
+  "scene": "Truck",
+  "view_count": 251,
+  "scope": "all 251 views for MonoMVS geometry and reconstruction fitting",
+  "source": "/workspace/data/TanksAndTemples/TNT_GOF/TrainingSet/Truck",
+  "source_model": "/workspace/data/TanksAndTemples/TNT_GOF/TrainingSet/Truck/sparse/0",
+  "source_hashes": {
+    "cameras.bin": "4a503fe44492b099825a3ed584712f6b79fabc3693ebc60a83a8c3b043fd6a76",
+    "images.bin": "603a8879fa41efb1a0ff874a9975b47da33eaae45178dabfdf921c7aaa6b2741",
+    "points3D.bin": "e9109d98a3b5843aefab99d4a10e9c62f11b2457e7109d3779439234c20d325c"
+  },
+  "camera_models": [
+    "PINHOLE"
+  ],
+  "global_depth_range": [
+    0.4175592934351756,
+    127.16420263370779
+  ],
+  "per_view_depth_min": 0.5417538668433804,
+  "per_view_depth_max": 108.12124827282955,
+  "pairing": "top-30 sparse-COLMAP covisibility; camera-neighbor fallback",
+  "heldout_nvs_claim": false
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "gaugelock.mipnerf360.flowers.anchor_preparation.v4",
+  "status": "pass",
+  "scene": "flowers",
+  "view_scope": "151 fit views; 22 held-out views excluded from fitting and shell initialization",
+  "foreground": {
+    "source": "colmap_dense_fused_full_scene",
+    "raw_ply": "/workspace/data/mipnerf360_dense_colmap_fullscene_v4/flowers/dense/fused.ply",
+    "raw_ply_sha256": "ea5aeb77bfbf648d76703b578a9a4b4a02ea68f3d24f7795cd234bffd8b673e1",
+    "provenance_record": "/workspace/data/mipnerf360_dense_colmap_fullscene_v4/flowers/GEOMETRY_PROVENANCE.json",
+    "provenance_record_sha256": "b67ddffbc8af4571421dec4a8c76a17a7b9d6a33d59fca6e9f3f290f805aae7d",
+    "raw_count": 2797878,
+    "anchor_count": 2073086,
+    "voxel_size_model_units": 0.0063043319292317235,
+    "open3d_minimum_voxel_size_model_units": 2.877817736565196e-07,
+    "downsampling_method": "open3d_voxel_average",
+    "outlier_filter_quantile": 0.999,
+    "outlier_count_removed": 2075,
+    "outlier_radius_limit_model_units": 54.49844217724022,
+    "estimated_native_spacing_model_units": 0.004767433849912945,
+    "centers_frozen": true
+  },
+  "background": {
+    "kind": "far-field spherical free/background initialization",
+    "count": 54799,
+    "center_model_units": [
+      0.08860349655151367,
+      -0.00454644113779068,
+      -0.08716487884521484
+    ],
+    "radius_model_units": 128.19311199586022,
+    "radius_to_scene_extent": 4.738935453598635,
+    "point_radius_quantile": 0.995,
+    "point_radius_quantile_model_units": 42.73103733195341,
+    "point_radius_max_model_units": 54.500120922720946,
+    "camera_radius_max_model_units": 4.333649553282875,
+    "longitude_bins": 512,
+    "latitude_bins": 256,
+    "pixel_stride_at_rgb1600": 16,
+    "minimum_support": 2,
+    "centers_trainable": true,
+    "topology_trainable": true,
+    "residual_derived": false
+  },
+  "scene_extent_model_units": 27.051035670577328,
+  "initial_residual_seeding": false,
+  "online_residual_births": false
+}

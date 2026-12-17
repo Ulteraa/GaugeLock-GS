@@ -1,0 +1,32 @@
+# Environments, credentials, build output
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+venvs/
+.DS_Store
+
+# Large outputs (meshes, checkpoints, images, archives) are not tracked
+*.ply
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.zip
+*.tar
+*.tar.gz
+*.json.gz
+artifacts/
+data/
+checkpoints/
+
+# The README figure is the one tracked image
+!assets/overview.png

@@ -1,0 +1,34 @@
+{
+  "schema": "gaugelock.mipnerf360.transfer_guard.v4",
+  "scene": "bonsai",
+  "geometry_policy": {
+    "selected": "COLMAP dense/fused.ply reconstructed from the official full scene through CUDA pycolmap",
+    "poisson_mesh_used": false,
+    "monomvsnet_used": false,
+    "heldout_images_used_for_geometry": true,
+    "geometry_sha256_locked": true,
+    "minimum_dense_fused_vertices": 1000000,
+    "observed_dense_fused_vertices": null,
+    "guard_only_repair": true
+  },
+  "split_policy": {
+    "ordering": "registered images sorted by filename",
+    "heldout_rule": "zero-based index modulo 8 equals zero",
+    "fit_view_count": 255,
+    "heldout_view_count": 37,
+    "heldout_views_excluded_from_optimization": true,
+    "heldout_views_excluded_from_background_initialization": true,
+    "heldout_views_excluded_from_dense_mvs": false
+  },
+  "topology_guards": {
+    "foreground_capacity_minimum": 1000000,
+    "foreground_capacity_maximum": 2200000,
+    "foreground_inlier_quantile": 0.999,
+    "shell_point_radius_quantile": 0.995,
+    "maximum_shell_radius_to_scene_extent": 30.0,
+    "topology_execution_gate_step": 5000,
+    "gate_requirement": "at least one background clone or split event",
+    "residual_births_enabled": false
+  },
+  "claim_boundary": "The 37 evaluation RGB images are excluded from GaugeLock optimization and shell initialization, but the official sparse model and reconstructed dense geometry use the full scene. Results are transductive geometry-assisted held-out rendering, not strict leakage-free NVS."
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "gaugelock.tnt_truck.anchor_preparation.v1",
+  "status": "pass",
+  "scene": "Truck",
+  "view_scope": "all 251 views",
+  "foreground": {
+    "source": "MonoMVSNet all-view fused point cloud",
+    "raw_ply": "/workspace/gaugelock_tnt_truck_v1/monomvs_all251/Truck.ply",
+    "raw_ply_sha256": "341201df626460475eae9841f1bd08710547c90083e1bdeb76e19e895f321555",
+    "raw_count": 72862270,
+    "anchor_count": 2077755,
+    "voxel_size_model_units": 0.01416836403636711,
+    "open3d_minimum_voxel_size_model_units": 5.637731137891495e-07,
+    "downsampling_method": "open3d_voxel_average",
+    "outlier_filter_quantile": 0.999,
+    "outlier_count_removed": 2079,
+    "outlier_radius_limit_model_units": 53.128976433068644,
+    "estimated_native_spacing_model_units": 0.0003786819808731178,
+    "centers_frozen": true
+  },
+  "background": {
+    "kind": "far-field spherical free/background initialization",
+    "count": 46860,
+    "center_model_units": [
+      1.3816897869110107,
+      0.19188468158245087,
+      1.7147431373596191
+    ],
+    "radius_model_units": 132.6674507980491,
+    "radius_to_scene_extent": 5.0262219393838885,
+    "point_radius_quantile": 0.995,
+    "point_radius_quantile_model_units": 44.222483599349694,
+    "point_radius_max_model_units": 53.131858720388266,
+    "camera_radius_max_model_units": 6.0647136074205585,
+    "longitude_bins": 512,
+    "latitude_bins": 256,
+    "pixel_stride_at_rgb1600": 16,
+    "minimum_support": 2,
+    "centers_trainable": true,
+    "topology_trainable": true,
+    "residual_derived": false
+  },
+  "scene_extent_model_units": 26.39506420488694,
+  "initial_residual_seeding": false,
+  "online_residual_births": false
+}

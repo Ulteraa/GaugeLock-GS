@@ -1,0 +1,48 @@
+{
+  "schema": "gaugelock.mipnerf360.treehill.anchor_preparation.v4",
+  "status": "pass",
+  "scene": "treehill",
+  "view_scope": "123 fit views; 18 held-out views excluded from fitting and shell initialization",
+  "foreground": {
+    "source": "colmap_dense_fused_full_scene",
+    "raw_ply": "/workspace/data/mipnerf360_dense_colmap_fullscene_v4/treehill/dense/fused.ply",
+    "raw_ply_sha256": "8a2a69dcd268039d104bd4f309d65a85513d6deea0efeb57b840306c1e8b9e79",
+    "provenance_record": "/workspace/data/mipnerf360_dense_colmap_fullscene_v4/treehill/GEOMETRY_PROVENANCE.json",
+    "provenance_record_sha256": "c558fe38d293e99a94a31cf193392c227d01f3c05ca3a8d7b1872989d07277e7",
+    "raw_count": 1304569,
+    "anchor_count": 1303265,
+    "voxel_size_model_units": 0.00484846153326734,
+    "open3d_minimum_voxel_size_model_units": 1.4757642936779951e-06,
+    "downsampling_method": "none_raw_within_capacity",
+    "outlier_filter_quantile": 0.999,
+    "outlier_count_removed": 1304,
+    "outlier_radius_limit_model_units": 110.0645685747123,
+    "estimated_native_spacing_model_units": 0.00484846153326734,
+    "centers_frozen": true
+  },
+  "background": {
+    "kind": "far-field spherical free/background initialization",
+    "count": 63986,
+    "center_model_units": [
+      -0.21430063247680664,
+      0.8288425803184509,
+      0.05925580859184265
+    ],
+    "radius_model_units": 169.1528935155199,
+    "radius_to_scene_extent": 10.106085614501556,
+    "point_radius_quantile": 0.995,
+    "point_radius_quantile_model_units": 56.38429783850664,
+    "point_radius_max_model_units": 110.06524246858233,
+    "camera_radius_max_model_units": 5.05787112804387,
+    "longitude_bins": 512,
+    "latitude_bins": 256,
+    "pixel_stride_at_rgb1600": 16,
+    "minimum_support": 2,
+    "centers_trainable": true,
+    "topology_trainable": true,
+    "residual_derived": false
+  },
+  "scene_extent_model_units": 16.73772615509974,
+  "initial_residual_seeding": false,
+  "online_residual_births": false
+}

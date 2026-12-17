@@ -1,0 +1,33 @@
+{
+  "schema": "gaugelock.mipnerf360.dense_colmap_geometry.v4",
+  "status": "pass",
+  "scene": "treehill",
+  "source_kind": "colmap_dense_fused_full_scene",
+  "selected_geometry": "/workspace/data/mipnerf360_dense_colmap_fullscene_v4/treehill/dense/fused.ply",
+  "selected_geometry_sha256": "8a2a69dcd268039d104bd4f309d65a85513d6deea0efeb57b840306c1e8b9e79",
+  "selected_geometry_size_bytes": 35223598,
+  "vertex_count": 1304569,
+  "minimum_vertex_guard": 1000000,
+  "fit_view_count": 123,
+  "heldout_view_count": 18,
+  "fit_image_names_sha256": "c909cfae02704c3d1fe9f9edd5b1fe07cf2f985873e33280d22048ea836e2f3b",
+  "heldout_image_names_sha256": "fb9c0178a257acc683d6844248088b0730115698f5a325de0dbcc5a2ac9c854e",
+  "heldout_images_used_for_geometry": true,
+  "strict_heldout_nvs_claim": false,
+  "transductive_geometry": true,
+  "poisson_mesh_used": false,
+  "monomvsnet_used": false,
+  "dense_pipeline": [
+    "pycolmap.undistort_images",
+    "pycolmap.patch_match_stereo",
+    "pycolmap.stereo_fusion"
+  ],
+  "pycolmap_version": "3.13.0",
+  "max_image_size": 1600,
+  "dense_input_images": "pinned repository benchmark-resolution images",
+  "source_repository_image_directory": "treehill/images",
+  "second_image_downsample_applied": false,
+  "sparse_intrinsics_and_points2d_scaled_to_repository_images": true,
+  "geometric_consistency": true,
+  "stereo_fusion_min_num_pixels": 5
+}

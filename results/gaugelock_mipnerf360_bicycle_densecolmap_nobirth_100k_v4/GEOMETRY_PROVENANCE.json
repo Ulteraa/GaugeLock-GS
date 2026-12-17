@@ -1,0 +1,32 @@
+{
+  "schema": "gaugelock.mipnerf360.dense_colmap_geometry.v4",
+  "status": "pass",
+  "scene": "bicycle",
+  "source_kind": "colmap_dense_fused_full_scene",
+  "selected_geometry": "/workspace/data/mipnerf360_dense_colmap_fullscene_v4/bicycle/dense/fused.ply",
+  "selected_geometry_sha256": "56d243c77b0d35cfc9aaabe32a8da0cf84fcb9fdfaec2c68d1e6564021754b31",
+  "selected_geometry_size_bytes": 84147517,
+  "vertex_count": 3116566,
+  "fit_view_count": 169,
+  "heldout_view_count": 25,
+  "fit_image_names_sha256": "ad0a322cbd1fa32cdaac4c20ff0262b252cff674699fc2e0495529d022be30c8",
+  "heldout_image_names_sha256": "15ad3d71edf54cf238d5d0f9b3701df1170119cb93dd81cb6edbe483824c87a9",
+  "heldout_images_used_for_geometry": true,
+  "strict_heldout_nvs_claim": false,
+  "transductive_geometry": true,
+  "poisson_mesh_used": false,
+  "monomvsnet_used": false,
+  "dense_pipeline": [
+    "pycolmap.undistort_images",
+    "pycolmap.patch_match_stereo",
+    "pycolmap.stereo_fusion"
+  ],
+  "pycolmap_version": "3.13.0",
+  "max_image_size": 1600,
+  "dense_input_images": "pinned repository benchmark-resolution images",
+  "source_repository_image_directory": "bicycle/images",
+  "second_image_downsample_applied": false,
+  "sparse_intrinsics_and_points2d_scaled_to_repository_images": true,
+  "geometric_consistency": true,
+  "stereo_fusion_min_num_pixels": 5
+}

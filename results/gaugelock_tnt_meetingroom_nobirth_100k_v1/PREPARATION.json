@@ -1,0 +1,25 @@
+{
+  "schema": "gaugelock.tnt_meetingroom.colmap_to_mvs.v1",
+  "status": "pass",
+  "scene": "Meetingroom",
+  "view_count": 371,
+  "scope": "all 371 views for MonoMVS geometry and reconstruction fitting",
+  "source": "/workspace/data/TanksAndTemples/TNT_GOF/TrainingSet/Meetingroom",
+  "source_model": "/workspace/data/TanksAndTemples/TNT_GOF/TrainingSet/Meetingroom/sparse/0",
+  "source_hashes": {
+    "cameras.bin": "4ac93bb73ef2b4286f22a35b2b4d949efae35e766d87f2e7f4d2ab8f7b401589",
+    "images.bin": "99196d31fddb60686f020a6a14f83a45939d10d9b56af0f6a8321c9a86db5799",
+    "points3D.bin": "8db4951217600dea1c3644d494da6400133e1e12dc9b3354a393220e79bebd03"
+  },
+  "camera_models": [
+    "PINHOLE"
+  ],
+  "global_depth_range": [
+    0.47803936524710733,
+    75.25499563036178
+  ],
+  "per_view_depth_min": 0.5333858618995596,
+  "per_view_depth_max": 75.25499563036178,
+  "pairing": "top-30 sparse-COLMAP covisibility; camera-neighbor fallback",
+  "heldout_nvs_claim": false
+}

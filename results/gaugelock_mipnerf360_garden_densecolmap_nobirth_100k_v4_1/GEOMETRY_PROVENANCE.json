@@ -1,0 +1,32 @@
+{
+  "schema": "gaugelock.mipnerf360.dense_colmap_geometry.v4",
+  "status": "pass",
+  "scene": "garden",
+  "source_kind": "colmap_dense_fused_full_scene",
+  "selected_geometry": "/workspace/data/mipnerf360_dense_colmap_fullscene_v4/garden/dense/fused.ply",
+  "selected_geometry_sha256": "75713737e0e47e0ea9a52ea5626ef78ca572f9d0debbc8395f5d3efa25dfb17a",
+  "selected_geometry_size_bytes": 82131022,
+  "vertex_count": 3041881,
+  "fit_view_count": 161,
+  "heldout_view_count": 24,
+  "fit_image_names_sha256": "3c3ed6aeb80a9762b96fddc090e5242f09de989a51b8bf7895934bed8f51ac1c",
+  "heldout_image_names_sha256": "1daed250ff6299f1ac9a0b69895358e72e4c96425cbc22832b6e7b7f463fe6d7",
+  "heldout_images_used_for_geometry": true,
+  "strict_heldout_nvs_claim": false,
+  "transductive_geometry": true,
+  "poisson_mesh_used": false,
+  "monomvsnet_used": false,
+  "dense_pipeline": [
+    "pycolmap.undistort_images",
+    "pycolmap.patch_match_stereo",
+    "pycolmap.stereo_fusion"
+  ],
+  "pycolmap_version": "3.13.0",
+  "max_image_size": 1600,
+  "dense_input_images": "pinned repository benchmark-resolution images",
+  "source_repository_image_directory": "garden/images",
+  "second_image_downsample_applied": false,
+  "sparse_intrinsics_and_points2d_scaled_to_repository_images": true,
+  "geometric_consistency": true,
+  "stereo_fusion_min_num_pixels": 5
+}

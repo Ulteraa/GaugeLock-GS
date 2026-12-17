@@ -1,0 +1,14 @@
+{
+  "schema": "gaugelock.tnt.nobirth_anchor_only_geometry.v1",
+  "status": "pass",
+  "geometry_population": "trusted MonoMVSNet anchors only",
+  "render_populations": [
+    "trusted anchors",
+    "free far-field background"
+  ],
+  "free_background_excluded": true,
+  "trusted_count": 2002756,
+  "free_count_excluded": 62493,
+  "trusted_centers_bitwise_unchanged": true,
+  "mesh_lab_point_cloud": "/workspace/gaugelock_tnt_courthouse_nobirth_100k_v1/runs/Courthouse/nobirth_all1106_100k/geometry/Courthouse_trusted_anchors_fixed.ply"
+}

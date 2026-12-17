@@ -1,0 +1,38 @@
+{
+  "schema": "gaugelock.tnt_courthouse.anchor_preparation.v1",
+  "status": "pass",
+  "scene": "Courthouse",
+  "view_scope": "all 1106 views",
+  "foreground": {
+    "source": "MonoMVSNet all-view fused point cloud",
+    "raw_ply": "/workspace/gaugelock_tnt_courthouse_v1/monomvs_all1106/Courthouse.ply",
+    "raw_ply_sha256": "5d9319b3476929089fefc027cc0c43674f792a51cd1abbc13ff94592c649f03a",
+    "raw_count": 189034958,
+    "anchor_count": 2002756,
+    "voxel_size_model_units": 0.00961303966496002,
+    "open3d_minimum_voxel_size_model_units": 0.0009154950389245036,
+    "downsampling_method": "open3d_voxel_average",
+    "estimated_native_spacing_model_units": 0.000184074024278417,
+    "centers_frozen": true
+  },
+  "background": {
+    "kind": "far-field spherical free/background initialization",
+    "count": 62493,
+    "center_model_units": [
+      -1.1555718779563904,
+      -0.4743981510400772,
+      0.6852339208126068
+    ],
+    "radius_model_units": 1171610.3706633556,
+    "longitude_bins": 512,
+    "latitude_bins": 256,
+    "pixel_stride_at_rgb1600": 16,
+    "minimum_support": 2,
+    "centers_trainable": true,
+    "topology_trainable": true,
+    "residual_derived": false
+  },
+  "scene_extent_model_units": 6.338496907730487,
+  "initial_residual_seeding": false,
+  "online_residual_births": false
+}

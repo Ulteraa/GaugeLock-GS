@@ -1,0 +1,28 @@
+{
+  "schema": "gaugelock.package_source_manifest.v1",
+  "package": "GaugeLock_TnT_Barn_NoBirth100K_v1",
+  "files": {
+    "README.md": "9a59e9c27eb225e79f61599d2be9aba64a19a415c7de020386717a77150de389",
+    "anchor_io.py": "8008a2cfe64f39882ec1edf94e7b81166e0b7b18ce94a4bf921493d88bde80d3",
+    "barn.txt": "bbea4cba5bf6c8ac06c2610a9a89792b0f35fa1aa3a667038a6960dbd6ab3ac4",
+    "derive_official_runner.py": "3dfd273315fa7a9e6d690db680c710895ae158894bb69a62549cb5dbeb9653d5",
+    "free_2dgs.py": "4762752b25908e755cb0459faa296aef949f6055b06cc9aa96fc65cf59f7fbf3",
+    "harness_utils.py": "654f98e8633bb1844205aa82843df0c3a70da6904ce716a874696d558a382d1d",
+    "hybrid_render.py": "89a68040df2de04b9c71ec8e971d24b96c0fea6d63a9878164cd29088c8453bc",
+    "image_utils.py": "b5b6ee6b339fb4aad6ce1bf7812841247e5ff672d28fecfa2534dc270454b7d0",
+    "install.sh": "11ffb80308c2b22097c01b6f6e09cf6885783ced872df0d731b5a4d638ab1c96",
+    "make_review.py": "874c992a7b1df4f4d061a13dd798fd0df03ae37ae0c950fffcf6e8dc20e229cd",
+    "package_selftest.py": "69972ef03b80af8ff6c6a793d123a4eeab8e1be76fdb363db4935ef4878f234b",
+    "preflight.py": "80b7e04602ac3a81c969548812b1dd250c59612b86a9ddd258452c588b455ec7",
+    "prepare_barn_mvs.py": "883eb94324d333be8f39a037a678d95fdadd4bdabb878047c4a880fb43434e8d",
+    "prepare_gaugelock_anchors.py": "d4f81c86e6345134772182be5deafe0f3627f295ede9bbca601ac8f602b5f1b1",
+    "protocol.py": "11c29a7b556674975d0db881ccf10eca80d33e67043aa9838287b3dcce0773b6",
+    "run_monomvs_anchors.sh": "dd6381d876ae7b123fc0720ab5a8f008b561dba12507e89379121ed71365b9ae",
+    "run_prepare.sh": "cb6679e357bc2ac25f39fec87bceed2fa92aed15496e1c9f6e8d4ce5b9d3b8d0",
+    "run_reconstruction.sh": "3e5d0064de9e62297b97bb755eee4da36b2666b631ec33cd0ce4ecc41ad16fc3",
+    "tnt_data.py": "4851fe90d1d5d47f640ad38d37455f154e5641592d4b38109f87f4ce8c8ebc6d",
+    "train_reconstruction.py": "405897077e8e66cd01eb7ca16d0c0de8043c881d38a5170bbcf1a5f63208b02a",
+    "verify_manifest.py": "f6d3c265d8e0b5398fedaa5b1a6b48682f15240366b2515e36496a6720f062db",
+    "visibility.py": "3032806ff2ea8305b8ed13ee59476d4dc48b4dcf9ec8fdc590e1038b43bd12ec"
+  }
+}

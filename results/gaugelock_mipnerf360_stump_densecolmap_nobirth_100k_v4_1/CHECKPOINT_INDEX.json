@@ -1,0 +1,14 @@
+{
+  "schema": "gaugelock.mipnerf360.densecolmap.nobirth_checkpoint_index.v4",
+  "latest_step": 100000,
+  "latest_checkpoint": "/workspace/gaugelock_mipnerf360_stump_densecolmap_nobirth_100k_v4_1/runs/stump/nobirth_train109_test16_100k/checkpoints/latest.pt",
+  "completed_steps": [
+    5000,
+    10000,
+    20000,
+    40000,
+    60000,
+    80000,
+    100000
+  ]
+}

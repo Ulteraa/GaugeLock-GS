@@ -1,0 +1,14 @@
+{
+  "schema": "gaugelock.tnt.nobirth_anchor_only_geometry.v1",
+  "status": "pass",
+  "geometry_population": "trusted MonoMVSNet anchors only",
+  "render_populations": [
+    "trusted anchors",
+    "free far-field background"
+  ],
+  "free_background_excluded": true,
+  "trusted_count": 2108741,
+  "free_count_excluded": 2500000,
+  "trusted_centers_bitwise_unchanged": true,
+  "mesh_lab_point_cloud": "/workspace/gaugelock_tnt_ignatius_nobirth_100k_v1/runs/Ignatius/nobirth_all263_100k/geometry/Ignatius_trusted_anchors_fixed.ply"
+}

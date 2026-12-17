@@ -1,0 +1,1299 @@
+{
+  "views": [
+    {
+      "view_id": 0,
+      "colmap_image_id": 1,
+      "source_name": "DSC07956.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4953
+    },
+    {
+      "view_id": 1,
+      "colmap_image_id": 2,
+      "source_name": "DSC07957.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5000
+    },
+    {
+      "view_id": 2,
+      "colmap_image_id": 3,
+      "source_name": "DSC07958.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4751
+    },
+    {
+      "view_id": 3,
+      "colmap_image_id": 4,
+      "source_name": "DSC07959.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4681
+    },
+    {
+      "view_id": 4,
+      "colmap_image_id": 5,
+      "source_name": "DSC07960.JPG",
+      "camera_id": 1,
+      "sparse_observations": 3910
+    },
+    {
+      "view_id": 5,
+      "colmap_image_id": 6,
+      "source_name": "DSC07961.JPG",
+      "camera_id": 1,
+      "sparse_observations": 3171
+    },
+    {
+      "view_id": 6,
+      "colmap_image_id": 7,
+      "source_name": "DSC07962.JPG",
+      "camera_id": 1,
+      "sparse_observations": 2797
+    },
+    {
+      "view_id": 7,
+      "colmap_image_id": 8,
+      "source_name": "DSC07963.JPG",
+      "camera_id": 1,
+      "sparse_observations": 2701
+    },
+    {
+      "view_id": 8,
+      "colmap_image_id": 9,
+      "source_name": "DSC07964.JPG",
+      "camera_id": 1,
+      "sparse_observations": 2845
+    },
+    {
+      "view_id": 9,
+      "colmap_image_id": 10,
+      "source_name": "DSC07965.JPG",
+      "camera_id": 1,
+      "sparse_observations": 3126
+    },
+    {
+      "view_id": 10,
+      "colmap_image_id": 11,
+      "source_name": "DSC07966.JPG",
+      "camera_id": 1,
+      "sparse_observations": 3185
+    },
+    {
+      "view_id": 11,
+      "colmap_image_id": 12,
+      "source_name": "DSC07967.JPG",
+      "camera_id": 1,
+      "sparse_observations": 3327
+    },
+    {
+      "view_id": 12,
+      "colmap_image_id": 13,
+      "source_name": "DSC07968.JPG",
+      "camera_id": 1,
+      "sparse_observations": 3515
+    },
+    {
+      "view_id": 13,
+      "colmap_image_id": 14,
+      "source_name": "DSC07969.JPG",
+      "camera_id": 1,
+      "sparse_observations": 3717
+    },
+    {
+      "view_id": 14,
+      "colmap_image_id": 15,
+      "source_name": "DSC07970.JPG",
+      "camera_id": 1,
+      "sparse_observations": 3895
+    },
+    {
+      "view_id": 15,
+      "colmap_image_id": 16,
+      "source_name": "DSC07971.JPG",
+      "camera_id": 1,
+      "sparse_observations": 3971
+    },
+    {
+      "view_id": 16,
+      "colmap_image_id": 17,
+      "source_name": "DSC07972.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4003
+    },
+    {
+      "view_id": 17,
+      "colmap_image_id": 18,
+      "source_name": "DSC07973.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4063
+    },
+    {
+      "view_id": 18,
+      "colmap_image_id": 19,
+      "source_name": "DSC07974.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4381
+    },
+    {
+      "view_id": 19,
+      "colmap_image_id": 20,
+      "source_name": "DSC07975.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4580
+    },
+    {
+      "view_id": 20,
+      "colmap_image_id": 21,
+      "source_name": "DSC07976.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4755
+    },
+    {
+      "view_id": 21,
+      "colmap_image_id": 22,
+      "source_name": "DSC07977.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4574
+    },
+    {
+      "view_id": 22,
+      "colmap_image_id": 23,
+      "source_name": "DSC07978.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4377
+    },
+    {
+      "view_id": 23,
+      "colmap_image_id": 24,
+      "source_name": "DSC07979.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4309
+    },
+    {
+      "view_id": 24,
+      "colmap_image_id": 25,
+      "source_name": "DSC07980.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4609
+    },
+    {
+      "view_id": 25,
+      "colmap_image_id": 26,
+      "source_name": "DSC07981.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4087
+    },
+    {
+      "view_id": 26,
+      "colmap_image_id": 27,
+      "source_name": "DSC07982.JPG",
+      "camera_id": 1,
+      "sparse_observations": 3879
+    },
+    {
+      "view_id": 27,
+      "colmap_image_id": 28,
+      "source_name": "DSC07983.JPG",
+      "camera_id": 1,
+      "sparse_observations": 3951
+    },
+    {
+      "view_id": 28,
+      "colmap_image_id": 29,
+      "source_name": "DSC07984.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4154
+    },
+    {
+      "view_id": 29,
+      "colmap_image_id": 30,
+      "source_name": "DSC07985.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4478
+    },
+    {
+      "view_id": 30,
+      "colmap_image_id": 31,
+      "source_name": "DSC07986.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4319
+    },
+    {
+      "view_id": 31,
+      "colmap_image_id": 32,
+      "source_name": "DSC07987.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4259
+    },
+    {
+      "view_id": 32,
+      "colmap_image_id": 33,
+      "source_name": "DSC07988.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4493
+    },
+    {
+      "view_id": 33,
+      "colmap_image_id": 34,
+      "source_name": "DSC07989.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6713
+    },
+    {
+      "view_id": 34,
+      "colmap_image_id": 35,
+      "source_name": "DSC07990.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6174
+    },
+    {
+      "view_id": 35,
+      "colmap_image_id": 36,
+      "source_name": "DSC07991.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5943
+    },
+    {
+      "view_id": 36,
+      "colmap_image_id": 37,
+      "source_name": "DSC07992.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5741
+    },
+    {
+      "view_id": 37,
+      "colmap_image_id": 38,
+      "source_name": "DSC07993.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5209
+    },
+    {
+      "view_id": 38,
+      "colmap_image_id": 39,
+      "source_name": "DSC07994.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4611
+    },
+    {
+      "view_id": 39,
+      "colmap_image_id": 40,
+      "source_name": "DSC07995.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4195
+    },
+    {
+      "view_id": 40,
+      "colmap_image_id": 41,
+      "source_name": "DSC07996.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4368
+    },
+    {
+      "view_id": 41,
+      "colmap_image_id": 42,
+      "source_name": "DSC07997.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4219
+    },
+    {
+      "view_id": 42,
+      "colmap_image_id": 43,
+      "source_name": "DSC07998.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4690
+    },
+    {
+      "view_id": 43,
+      "colmap_image_id": 44,
+      "source_name": "DSC07999.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4647
+    },
+    {
+      "view_id": 44,
+      "colmap_image_id": 45,
+      "source_name": "DSC08000.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4650
+    },
+    {
+      "view_id": 45,
+      "colmap_image_id": 46,
+      "source_name": "DSC08001.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4536
+    },
+    {
+      "view_id": 46,
+      "colmap_image_id": 47,
+      "source_name": "DSC08002.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4553
+    },
+    {
+      "view_id": 47,
+      "colmap_image_id": 48,
+      "source_name": "DSC08003.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4717
+    },
+    {
+      "view_id": 48,
+      "colmap_image_id": 49,
+      "source_name": "DSC08004.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4756
+    },
+    {
+      "view_id": 49,
+      "colmap_image_id": 50,
+      "source_name": "DSC08005.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4867
+    },
+    {
+      "view_id": 50,
+      "colmap_image_id": 51,
+      "source_name": "DSC08006.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4746
+    },
+    {
+      "view_id": 51,
+      "colmap_image_id": 52,
+      "source_name": "DSC08007.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4690
+    },
+    {
+      "view_id": 52,
+      "colmap_image_id": 53,
+      "source_name": "DSC08008.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4594
+    },
+    {
+      "view_id": 53,
+      "colmap_image_id": 54,
+      "source_name": "DSC08009.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4934
+    },
+    {
+      "view_id": 54,
+      "colmap_image_id": 55,
+      "source_name": "DSC08010.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5226
+    },
+    {
+      "view_id": 55,
+      "colmap_image_id": 56,
+      "source_name": "DSC08011.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5226
+    },
+    {
+      "view_id": 56,
+      "colmap_image_id": 57,
+      "source_name": "DSC08012.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5673
+    },
+    {
+      "view_id": 57,
+      "colmap_image_id": 58,
+      "source_name": "DSC08013.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5292
+    },
+    {
+      "view_id": 58,
+      "colmap_image_id": 59,
+      "source_name": "DSC08014.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5246
+    },
+    {
+      "view_id": 59,
+      "colmap_image_id": 60,
+      "source_name": "DSC08015.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5097
+    },
+    {
+      "view_id": 60,
+      "colmap_image_id": 61,
+      "source_name": "DSC08016.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4574
+    },
+    {
+      "view_id": 61,
+      "colmap_image_id": 62,
+      "source_name": "DSC08017.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6071
+    },
+    {
+      "view_id": 62,
+      "colmap_image_id": 63,
+      "source_name": "DSC08018.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4203
+    },
+    {
+      "view_id": 63,
+      "colmap_image_id": 64,
+      "source_name": "DSC08019.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4768
+    },
+    {
+      "view_id": 64,
+      "colmap_image_id": 65,
+      "source_name": "DSC08020.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5311
+    },
+    {
+      "view_id": 65,
+      "colmap_image_id": 66,
+      "source_name": "DSC08021.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5440
+    },
+    {
+      "view_id": 66,
+      "colmap_image_id": 67,
+      "source_name": "DSC08022.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5547
+    },
+    {
+      "view_id": 67,
+      "colmap_image_id": 68,
+      "source_name": "DSC08023.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6275
+    },
+    {
+      "view_id": 68,
+      "colmap_image_id": 69,
+      "source_name": "DSC08024.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6890
+    },
+    {
+      "view_id": 69,
+      "colmap_image_id": 70,
+      "source_name": "DSC08025.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6977
+    },
+    {
+      "view_id": 70,
+      "colmap_image_id": 71,
+      "source_name": "DSC08026.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6326
+    },
+    {
+      "view_id": 71,
+      "colmap_image_id": 72,
+      "source_name": "DSC08027.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6069
+    },
+    {
+      "view_id": 72,
+      "colmap_image_id": 73,
+      "source_name": "DSC08028.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5867
+    },
+    {
+      "view_id": 73,
+      "colmap_image_id": 74,
+      "source_name": "DSC08029.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4969
+    },
+    {
+      "view_id": 74,
+      "colmap_image_id": 75,
+      "source_name": "DSC08030.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4878
+    },
+    {
+      "view_id": 75,
+      "colmap_image_id": 76,
+      "source_name": "DSC08031.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5361
+    },
+    {
+      "view_id": 76,
+      "colmap_image_id": 77,
+      "source_name": "DSC08032.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5391
+    },
+    {
+      "view_id": 77,
+      "colmap_image_id": 78,
+      "source_name": "DSC08033.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5435
+    },
+    {
+      "view_id": 78,
+      "colmap_image_id": 79,
+      "source_name": "DSC08034.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5375
+    },
+    {
+      "view_id": 79,
+      "colmap_image_id": 80,
+      "source_name": "DSC08035.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5417
+    },
+    {
+      "view_id": 80,
+      "colmap_image_id": 81,
+      "source_name": "DSC08036.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5281
+    },
+    {
+      "view_id": 81,
+      "colmap_image_id": 82,
+      "source_name": "DSC08037.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5321
+    },
+    {
+      "view_id": 82,
+      "colmap_image_id": 83,
+      "source_name": "DSC08038.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5299
+    },
+    {
+      "view_id": 83,
+      "colmap_image_id": 84,
+      "source_name": "DSC08039.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4961
+    },
+    {
+      "view_id": 84,
+      "colmap_image_id": 85,
+      "source_name": "DSC08040.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4467
+    },
+    {
+      "view_id": 85,
+      "colmap_image_id": 86,
+      "source_name": "DSC08041.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4681
+    },
+    {
+      "view_id": 86,
+      "colmap_image_id": 87,
+      "source_name": "DSC08042.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5182
+    },
+    {
+      "view_id": 87,
+      "colmap_image_id": 88,
+      "source_name": "DSC08043.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5063
+    },
+    {
+      "view_id": 88,
+      "colmap_image_id": 89,
+      "source_name": "DSC08044.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5218
+    },
+    {
+      "view_id": 89,
+      "colmap_image_id": 90,
+      "source_name": "DSC08045.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5060
+    },
+    {
+      "view_id": 90,
+      "colmap_image_id": 91,
+      "source_name": "DSC08046.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4754
+    },
+    {
+      "view_id": 91,
+      "colmap_image_id": 92,
+      "source_name": "DSC08047.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5432
+    },
+    {
+      "view_id": 92,
+      "colmap_image_id": 93,
+      "source_name": "DSC08048.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6497
+    },
+    {
+      "view_id": 93,
+      "colmap_image_id": 94,
+      "source_name": "DSC08049.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4645
+    },
+    {
+      "view_id": 94,
+      "colmap_image_id": 95,
+      "source_name": "DSC08050.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4741
+    },
+    {
+      "view_id": 95,
+      "colmap_image_id": 96,
+      "source_name": "DSC08051.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5261
+    },
+    {
+      "view_id": 96,
+      "colmap_image_id": 97,
+      "source_name": "DSC08052.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5100
+    },
+    {
+      "view_id": 97,
+      "colmap_image_id": 98,
+      "source_name": "DSC08053.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5407
+    },
+    {
+      "view_id": 98,
+      "colmap_image_id": 99,
+      "source_name": "DSC08054.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6250
+    },
+    {
+      "view_id": 99,
+      "colmap_image_id": 100,
+      "source_name": "DSC08055.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6625
+    },
+    {
+      "view_id": 100,
+      "colmap_image_id": 101,
+      "source_name": "DSC08056.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5908
+    },
+    {
+      "view_id": 101,
+      "colmap_image_id": 102,
+      "source_name": "DSC08057.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5968
+    },
+    {
+      "view_id": 102,
+      "colmap_image_id": 103,
+      "source_name": "DSC08058.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5881
+    },
+    {
+      "view_id": 103,
+      "colmap_image_id": 104,
+      "source_name": "DSC08059.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5491
+    },
+    {
+      "view_id": 104,
+      "colmap_image_id": 105,
+      "source_name": "DSC08060.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5498
+    },
+    {
+      "view_id": 105,
+      "colmap_image_id": 106,
+      "source_name": "DSC08061.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5718
+    },
+    {
+      "view_id": 106,
+      "colmap_image_id": 107,
+      "source_name": "DSC08062.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5676
+    },
+    {
+      "view_id": 107,
+      "colmap_image_id": 108,
+      "source_name": "DSC08063.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5868
+    },
+    {
+      "view_id": 108,
+      "colmap_image_id": 109,
+      "source_name": "DSC08064.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5807
+    },
+    {
+      "view_id": 109,
+      "colmap_image_id": 110,
+      "source_name": "DSC08065.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5652
+    },
+    {
+      "view_id": 110,
+      "colmap_image_id": 111,
+      "source_name": "DSC08066.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5524
+    },
+    {
+      "view_id": 111,
+      "colmap_image_id": 112,
+      "source_name": "DSC08067.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5504
+    },
+    {
+      "view_id": 112,
+      "colmap_image_id": 113,
+      "source_name": "DSC08068.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5602
+    },
+    {
+      "view_id": 113,
+      "colmap_image_id": 114,
+      "source_name": "DSC08069.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5075
+    },
+    {
+      "view_id": 114,
+      "colmap_image_id": 115,
+      "source_name": "DSC08070.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4754
+    },
+    {
+      "view_id": 115,
+      "colmap_image_id": 116,
+      "source_name": "DSC08071.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5013
+    },
+    {
+      "view_id": 116,
+      "colmap_image_id": 117,
+      "source_name": "DSC08072.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5072
+    },
+    {
+      "view_id": 117,
+      "colmap_image_id": 118,
+      "source_name": "DSC08073.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4946
+    },
+    {
+      "view_id": 118,
+      "colmap_image_id": 119,
+      "source_name": "DSC08074.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5146
+    },
+    {
+      "view_id": 119,
+      "colmap_image_id": 120,
+      "source_name": "DSC08075.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5102
+    },
+    {
+      "view_id": 120,
+      "colmap_image_id": 121,
+      "source_name": "DSC08076.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4639
+    },
+    {
+      "view_id": 121,
+      "colmap_image_id": 122,
+      "source_name": "DSC08077.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4597
+    },
+    {
+      "view_id": 122,
+      "colmap_image_id": 123,
+      "source_name": "DSC08078.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6422
+    },
+    {
+      "view_id": 123,
+      "colmap_image_id": 124,
+      "source_name": "DSC08079.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6389
+    },
+    {
+      "view_id": 124,
+      "colmap_image_id": 125,
+      "source_name": "DSC08080.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6446
+    },
+    {
+      "view_id": 125,
+      "colmap_image_id": 126,
+      "source_name": "DSC08081.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4968
+    },
+    {
+      "view_id": 126,
+      "colmap_image_id": 127,
+      "source_name": "DSC08082.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5622
+    },
+    {
+      "view_id": 127,
+      "colmap_image_id": 128,
+      "source_name": "DSC08083.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6393
+    },
+    {
+      "view_id": 128,
+      "colmap_image_id": 129,
+      "source_name": "DSC08084.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5816
+    },
+    {
+      "view_id": 129,
+      "colmap_image_id": 130,
+      "source_name": "DSC08085.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5793
+    },
+    {
+      "view_id": 130,
+      "colmap_image_id": 131,
+      "source_name": "DSC08086.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5842
+    },
+    {
+      "view_id": 131,
+      "colmap_image_id": 132,
+      "source_name": "DSC08087.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5670
+    },
+    {
+      "view_id": 132,
+      "colmap_image_id": 133,
+      "source_name": "DSC08088.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5695
+    },
+    {
+      "view_id": 133,
+      "colmap_image_id": 134,
+      "source_name": "DSC08089.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5975
+    },
+    {
+      "view_id": 134,
+      "colmap_image_id": 135,
+      "source_name": "DSC08090.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6177
+    },
+    {
+      "view_id": 135,
+      "colmap_image_id": 136,
+      "source_name": "DSC08091.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6118
+    },
+    {
+      "view_id": 136,
+      "colmap_image_id": 137,
+      "source_name": "DSC08092.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5909
+    },
+    {
+      "view_id": 137,
+      "colmap_image_id": 138,
+      "source_name": "DSC08093.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5672
+    },
+    {
+      "view_id": 138,
+      "colmap_image_id": 139,
+      "source_name": "DSC08094.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5360
+    },
+    {
+      "view_id": 139,
+      "colmap_image_id": 140,
+      "source_name": "DSC08095.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5564
+    },
+    {
+      "view_id": 140,
+      "colmap_image_id": 141,
+      "source_name": "DSC08096.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5514
+    },
+    {
+      "view_id": 141,
+      "colmap_image_id": 142,
+      "source_name": "DSC08097.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5177
+    },
+    {
+      "view_id": 142,
+      "colmap_image_id": 143,
+      "source_name": "DSC08098.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5314
+    },
+    {
+      "view_id": 143,
+      "colmap_image_id": 144,
+      "source_name": "DSC08099.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5710
+    },
+    {
+      "view_id": 144,
+      "colmap_image_id": 145,
+      "source_name": "DSC08100.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5938
+    },
+    {
+      "view_id": 145,
+      "colmap_image_id": 146,
+      "source_name": "DSC08101.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5857
+    },
+    {
+      "view_id": 146,
+      "colmap_image_id": 147,
+      "source_name": "DSC08102.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6685
+    },
+    {
+      "view_id": 147,
+      "colmap_image_id": 148,
+      "source_name": "DSC08103.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6635
+    },
+    {
+      "view_id": 148,
+      "colmap_image_id": 149,
+      "source_name": "DSC08104.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6863
+    },
+    {
+      "view_id": 149,
+      "colmap_image_id": 150,
+      "source_name": "DSC08105.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6413
+    },
+    {
+      "view_id": 150,
+      "colmap_image_id": 151,
+      "source_name": "DSC08106.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6447
+    },
+    {
+      "view_id": 151,
+      "colmap_image_id": 152,
+      "source_name": "DSC08107.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6232
+    },
+    {
+      "view_id": 152,
+      "colmap_image_id": 153,
+      "source_name": "DSC08108.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6270
+    },
+    {
+      "view_id": 153,
+      "colmap_image_id": 154,
+      "source_name": "DSC08109.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6455
+    },
+    {
+      "view_id": 154,
+      "colmap_image_id": 155,
+      "source_name": "DSC08110.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6472
+    },
+    {
+      "view_id": 155,
+      "colmap_image_id": 156,
+      "source_name": "DSC08111.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6205
+    },
+    {
+      "view_id": 156,
+      "colmap_image_id": 157,
+      "source_name": "DSC08112.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5541
+    },
+    {
+      "view_id": 157,
+      "colmap_image_id": 158,
+      "source_name": "DSC08113.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6221
+    },
+    {
+      "view_id": 158,
+      "colmap_image_id": 159,
+      "source_name": "DSC08114.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6231
+    },
+    {
+      "view_id": 159,
+      "colmap_image_id": 160,
+      "source_name": "DSC08115.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5705
+    },
+    {
+      "view_id": 160,
+      "colmap_image_id": 161,
+      "source_name": "DSC08116.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5767
+    },
+    {
+      "view_id": 161,
+      "colmap_image_id": 162,
+      "source_name": "DSC08117.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5727
+    },
+    {
+      "view_id": 162,
+      "colmap_image_id": 163,
+      "source_name": "DSC08118.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5583
+    },
+    {
+      "view_id": 163,
+      "colmap_image_id": 164,
+      "source_name": "DSC08119.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5508
+    },
+    {
+      "view_id": 164,
+      "colmap_image_id": 165,
+      "source_name": "DSC08120.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5412
+    },
+    {
+      "view_id": 165,
+      "colmap_image_id": 166,
+      "source_name": "DSC08121.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6051
+    },
+    {
+      "view_id": 166,
+      "colmap_image_id": 167,
+      "source_name": "DSC08122.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5727
+    },
+    {
+      "view_id": 167,
+      "colmap_image_id": 168,
+      "source_name": "DSC08123.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5140
+    },
+    {
+      "view_id": 168,
+      "colmap_image_id": 169,
+      "source_name": "DSC08124.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4951
+    },
+    {
+      "view_id": 169,
+      "colmap_image_id": 170,
+      "source_name": "DSC08125.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4791
+    },
+    {
+      "view_id": 170,
+      "colmap_image_id": 171,
+      "source_name": "DSC08126.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4945
+    },
+    {
+      "view_id": 171,
+      "colmap_image_id": 172,
+      "source_name": "DSC08127.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4022
+    },
+    {
+      "view_id": 172,
+      "colmap_image_id": 173,
+      "source_name": "DSC08128.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5269
+    },
+    {
+      "view_id": 173,
+      "colmap_image_id": 174,
+      "source_name": "DSC08129.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5622
+    },
+    {
+      "view_id": 174,
+      "colmap_image_id": 175,
+      "source_name": "DSC08130.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5731
+    },
+    {
+      "view_id": 175,
+      "colmap_image_id": 176,
+      "source_name": "DSC08131.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6619
+    },
+    {
+      "view_id": 176,
+      "colmap_image_id": 177,
+      "source_name": "DSC08132.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6815
+    },
+    {
+      "view_id": 177,
+      "colmap_image_id": 178,
+      "source_name": "DSC08133.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5894
+    },
+    {
+      "view_id": 178,
+      "colmap_image_id": 179,
+      "source_name": "DSC08134.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5818
+    },
+    {
+      "view_id": 179,
+      "colmap_image_id": 180,
+      "source_name": "DSC08135.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6055
+    },
+    {
+      "view_id": 180,
+      "colmap_image_id": 181,
+      "source_name": "DSC08136.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4593
+    },
+    {
+      "view_id": 181,
+      "colmap_image_id": 182,
+      "source_name": "DSC08137.JPG",
+      "camera_id": 1,
+      "sparse_observations": 4711
+    },
+    {
+      "view_id": 182,
+      "colmap_image_id": 183,
+      "source_name": "DSC08138.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5836
+    },
+    {
+      "view_id": 183,
+      "colmap_image_id": 184,
+      "source_name": "DSC08139.JPG",
+      "camera_id": 1,
+      "sparse_observations": 5934
+    },
+    {
+      "view_id": 184,
+      "colmap_image_id": 185,
+      "source_name": "DSC08140.JPG",
+      "camera_id": 1,
+      "sparse_observations": 6594
+    }
+  ]
+}

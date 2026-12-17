@@ -1,0 +1,36 @@
+{
+  "schema": "gaugelock.tnt_barn.anchor_preparation.v1",
+  "status": "pass",
+  "scene": "Barn",
+  "view_scope": "all 410 views",
+  "foreground": {
+    "source": "MonoMVSNet all-view fused point cloud",
+    "raw_ply": "/workspace/gaugelock_tnt_barn_v1/monomvs_all410/Barn.ply",
+    "raw_ply_sha256": "1423356263eff9250eb7b8f55974556d7935679837c5f71a45349662f1f86ebc",
+    "raw_count": 78040755,
+    "anchor_count": 2173793,
+    "voxel_size_model_units": 0.012731827600800352,
+    "estimated_native_spacing_model_units": 0.0003253698711417416,
+    "centers_frozen": true
+  },
+  "background": {
+    "kind": "far-field spherical free/background initialization",
+    "count": 49153,
+    "center_model_units": [
+      -0.6080754399299622,
+      -0.5457844138145447,
+      2.413252830505371
+    ],
+    "radius_model_units": 140.69787643180527,
+    "longitude_bins": 512,
+    "latitude_bins": 256,
+    "pixel_stride_at_rgb1600": 16,
+    "minimum_support": 2,
+    "centers_trainable": true,
+    "topology_trainable": true,
+    "residual_derived": false
+  },
+  "scene_extent_model_units": 15.857770924484658,
+  "initial_residual_seeding": false,
+  "online_residual_births": false
+}

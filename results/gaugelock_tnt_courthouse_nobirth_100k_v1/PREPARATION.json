@@ -1,0 +1,25 @@
+{
+  "schema": "gaugelock.tnt_courthouse.colmap_to_mvs.v1",
+  "status": "pass",
+  "scene": "Courthouse",
+  "view_count": 1106,
+  "scope": "all 1106 views for MonoMVS geometry and reconstruction fitting",
+  "source": "/workspace/data/TanksAndTemples/TNT_GOF/TrainingSet/Courthouse",
+  "source_model": "/workspace/data/TanksAndTemples/TNT_GOF/TrainingSet/Courthouse/sparse/0",
+  "source_hashes": {
+    "cameras.bin": "e12018dd377639f4b01079090adc7239c3d201eae418f59f189255993e586640",
+    "images.bin": "d3fc1c8f4da24afdca505a14f41fe0421324f697a232082481d58b1e6167ac0c",
+    "points3D.bin": "a52f8e98e63d04b66e38340eedf7411e09d00083f769ee25e79086a1d4da1fd6"
+  },
+  "camera_models": [
+    "PINHOLE"
+  ],
+  "global_depth_range": [
+    0.0803178812734384,
+    22.24596265101158
+  ],
+  "per_view_depth_min": 0.0803178812734384,
+  "per_view_depth_max": 22.24596265101158,
+  "pairing": "top-30 sparse-COLMAP covisibility; camera-neighbor fallback",
+  "heldout_nvs_claim": false
+}

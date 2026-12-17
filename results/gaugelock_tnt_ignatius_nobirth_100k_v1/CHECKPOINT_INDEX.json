@@ -1,0 +1,14 @@
+{
+  "schema": "gaugelock.tnt.nobirth_checkpoint_index.v1",
+  "latest_step": 100000,
+  "latest_checkpoint": "/workspace/gaugelock_tnt_ignatius_nobirth_100k_v1/runs/Ignatius/nobirth_all263_100k/checkpoints/latest.pt",
+  "completed_steps": [
+    5000,
+    10000,
+    20000,
+    40000,
+    60000,
+    80000,
+    100000
+  ]
+}

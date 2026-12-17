@@ -1,0 +1,48 @@
+{
+  "schema": "gaugelock.mipnerf360.bicycle.anchor_preparation.v4",
+  "status": "pass",
+  "scene": "bicycle",
+  "view_scope": "169 fit views; 25 held-out views excluded from fitting and shell initialization",
+  "foreground": {
+    "source": "colmap_dense_fused_full_scene",
+    "raw_ply": "/workspace/data/mipnerf360_dense_colmap_fullscene_v4/bicycle/dense/fused.ply",
+    "raw_ply_sha256": "56d243c77b0d35cfc9aaabe32a8da0cf84fcb9fdfaec2c68d1e6564021754b31",
+    "provenance_record": "/workspace/data/mipnerf360_dense_colmap_fullscene_v4/bicycle/GEOMETRY_PROVENANCE.json",
+    "provenance_record_sha256": "1e614a7cf20fc450ca477802d9536b8f7c25e32f9430db0f971b9e314136d07b",
+    "raw_count": 3116566,
+    "anchor_count": 2188043,
+    "voxel_size_model_units": 0.007518649098535632,
+    "open3d_minimum_voxel_size_model_units": 4.456449149558195e-07,
+    "downsampling_method": "open3d_voxel_average",
+    "outlier_filter_quantile": 0.999,
+    "outlier_count_removed": 2190,
+    "outlier_radius_limit_model_units": 82.04584239115694,
+    "estimated_native_spacing_model_units": 0.004283233398840495,
+    "centers_frozen": true
+  },
+  "background": {
+    "kind": "far-field spherical free/background initialization",
+    "count": 68501,
+    "center_model_units": [
+      0.21754798293113708,
+      1.0619803667068481,
+      0.35549837350845337
+    ],
+    "radius_model_units": 168.1762039099532,
+    "radius_to_scene_extent": 5.775814672958607,
+    "point_radius_quantile": 0.995,
+    "point_radius_quantile_model_units": 56.05873463665106,
+    "point_radius_max_model_units": 82.0473537202185,
+    "camera_radius_max_model_units": 4.559139157452182,
+    "longitude_bins": 512,
+    "latitude_bins": 256,
+    "pixel_stride_at_rgb1600": 16,
+    "minimum_support": 2,
+    "centers_trainable": true,
+    "topology_trainable": true,
+    "residual_derived": false
+  },
+  "scene_extent_model_units": 29.117313042838077,
+  "initial_residual_seeding": false,
+  "online_residual_births": false
+}

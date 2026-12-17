@@ -1,0 +1,29 @@
+{
+  "schema": "gaugelock.package_source_manifest.v1",
+  "package": "GaugeLock_MipNeRF360_Room_DenseCOLMAP_NoBirth100K_v4_2",
+  "files": {
+    "README.md": "ec53861d9539703e422755d3f5695000c66b4fcac9e258ef9b5c016282e7111e",
+    "SELECTION_EVIDENCE.json": "ea9666909e7883832ff11784824d524bd2a23e8c0ba2d9092ecbcd539d2595f7",
+    "TRANSFER_GUARD_EVIDENCE.json": "14b01daecd8d35eb5bf26098a152ee4b47ef0f74bce47f61cf701934f65a8406",
+    "anchor_io.py": "8008a2cfe64f39882ec1edf94e7b81166e0b7b18ce94a4bf921493d88bde80d3",
+    "download_hf_assets.py": "b11857c962ff569a2c4bfbebcab44e7741eead36ab48dff5d8b341dad934694d",
+    "free_2dgs.py": "4762752b25908e755cb0459faa296aef949f6055b06cc9aa96fc65cf59f7fbf3",
+    "harness_utils.py": "654f98e8633bb1844205aa82843df0c3a70da6904ce716a874696d558a382d1d",
+    "hybrid_render.py": "3e8946cf389409ad73a34b48c3179cecb14e9043a1e1cbacae7338d57166c567",
+    "image_utils.py": "b5b6ee6b339fb4aad6ce1bf7812841247e5ff672d28fecfa2534dc270454b7d0",
+    "install.sh": "527d42d2f36654e85e897a619fe57bcfe5b6a284f58c39b97024435f884c829d",
+    "make_review.py": "7d64ba6aea12c6b59295008eb014236012e74dd32f96da5e956a45a67af4a27a",
+    "mipnerf360_data.py": "da1c2cce91526c1ff928f8def0fffe7b589a4273c1520d48acaec324720cee4d",
+    "package_selftest.py": "73ffb807d205c7636fee4782e7bed61b0ae15601b1bd9d8f297893f1a22d1510",
+    "preflight.py": "3cafc31856c2e3449a09c0a6b47b3f9dc020086e7fd0d8e284a945201fd799b3",
+    "prepare_dense_colmap.py": "3735c53f9e3dd091ae6649a85a056a8706bf81a5fb5edbbe8aab4d48d3e72ebc",
+    "prepare_gaugelock_anchors.py": "6b0e8b1558cd6f42b3f20de15bd159cf96c194f7fd051f8f07d2fb3f2d4fbf93",
+    "prepare_mipnerf360_scene.py": "941b7cd0b29e14c32ac043e66e5f97b15e24461e7d75fb5c14c6eacb05db3eee",
+    "protocol.py": "530347ff68aa26e6b93a0ea8b5d54671f38115675a3c1a9eae885ef1c46086f3",
+    "run_prepare.sh": "05b6faced7e23f6791fa1f0b15dfee5f0cf5ff49385d82fd9c5214505e58eca0",
+    "run_reconstruction.sh": "1d0cd90612ae13f7aea28d2a82c3b348bf07a46cfd173047bd3cc3f924509688",
+    "train_reconstruction.py": "df63de2880aea236a33f5a940ce6982f1aeeeb94db07881983627749592181f3",
+    "verify_manifest.py": "2f2c7d02e65d50e6e20af2f05859895a280a83e3a262c27ac3aeaf3f1ae924aa",
+    "visibility.py": "3032806ff2ea8305b8ed13ee59476d4dc48b4dcf9ec8fdc590e1038b43bd12ec"
+  }
+}

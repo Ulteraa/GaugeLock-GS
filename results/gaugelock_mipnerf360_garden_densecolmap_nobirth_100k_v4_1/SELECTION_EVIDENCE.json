@@ -1,0 +1,46 @@
+{
+  "schema": "gaugelock.tnt.multiscene_strategy_selection.v1",
+  "status": "pass",
+  "selected_strategy": "capacity-matched NoBirth",
+  "selection_scene": "Train",
+  "selection_scope": "all 301 images used for fitting and evaluation",
+  "training_steps": 100000,
+  "primary_selection_metric": "mean per-view training-reconstruction PSNR",
+  "residual_birth_v8": {
+    "psnr_db": 24.67623313451119,
+    "ssim": 0.8552541891205746,
+    "peak_cuda_memory_gib": 9.494629383087158,
+    "elapsed_seconds": 22630.7875521183,
+    "run_result_sha256": "5a1bc8a4edcaa99a2fe8c314e5551c8af868c7505971e825f0cceecce66dc83d",
+    "review_archive_sha256": "edb8c3e0ea673231fd5a53f72f6aa1450f720b5c66370fc8033b961b4cce7caf"
+  },
+  "capacity_matched_nobirth": {
+    "psnr_db": 24.73890367292033,
+    "ssim": 0.8539519797131865,
+    "peak_cuda_memory_gib": 7.119480609893799,
+    "elapsed_seconds": 20466.966694831848,
+    "run_result_sha256": "95de48f02b37843829f270dcdf492cf14de499434c16576800753afd190d4991",
+    "review_archive_sha256": "ff733f4da075c9266c1fd96c827506650256966340f0cce3a7e3315640e2c7fa"
+  },
+  "nobirth_minus_residual_birth": {
+    "psnr_db": 0.06267053840914,
+    "ssim": -0.001302209407388,
+    "peak_cuda_memory_gib": -2.375148773193359,
+    "peak_cuda_memory_percent": -25.015708,
+    "elapsed_seconds": -2163.820857286453,
+    "elapsed_percent": -9.561403
+  },
+  "decision": "NoBirth has slightly higher observed PSNR and is operationally simpler; the small SSIM difference does not justify residual-specific birth machinery for multiscene transfer.",
+  "barn_transfer_confirmation": {
+    "status": "pass",
+    "steps": 100000,
+    "psnr_db": 25.817513602299915,
+    "ssim": 0.8249325009380899,
+    "matched_80k_psnr_db": 26.1029976760301,
+    "matched_80k_ssim": 0.8244100480544858,
+    "trusted_geometry_bitwise_unchanged": true,
+    "review_archive_sha256": "0257f2305b0fc233bafbbefd25eefb5361c3c69b1ecdfcbec6273c786ba107d0",
+    "run_result_sha256": "8658645a7bee254e01b8b148b5650a4e5df0bb28bb4cbe115bf659a1851ac1b1"
+  },
+  "endpoint_policy": "100K remains the primary endpoint; 80K is a predeclared secondary convergence diagnostic, not a post-hoc replacement."
+}

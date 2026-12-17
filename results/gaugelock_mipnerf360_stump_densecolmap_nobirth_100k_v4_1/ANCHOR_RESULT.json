@@ -1,0 +1,48 @@
+{
+  "schema": "gaugelock.mipnerf360.stump.anchor_preparation.v4",
+  "status": "pass",
+  "scene": "stump",
+  "view_scope": "109 fit views; 16 held-out views excluded from fitting and shell initialization",
+  "foreground": {
+    "source": "colmap_dense_fused_full_scene",
+    "raw_ply": "/workspace/data/mipnerf360_dense_colmap_fullscene_v4/stump/dense/fused.ply",
+    "raw_ply_sha256": "5eeac14d146e656912a1be700e336a9410738d3bdc37e3699bafa13b01a62131",
+    "provenance_record": "/workspace/data/mipnerf360_dense_colmap_fullscene_v4/stump/GEOMETRY_PROVENANCE.json",
+    "provenance_record_sha256": "880c1224e8ca63b3325ca71a263f57de5632e0f7c3d15cd0c8d48a898a67957f",
+    "raw_count": 2015610,
+    "anchor_count": 2013595,
+    "voxel_size_model_units": 0.005208386495940502,
+    "open3d_minimum_voxel_size_model_units": 6.205788739114145e-07,
+    "downsampling_method": "none_raw_within_capacity",
+    "outlier_filter_quantile": 0.999,
+    "outlier_count_removed": 2015,
+    "outlier_radius_limit_model_units": 110.53831032393902,
+    "estimated_native_spacing_model_units": 0.005188178980743352,
+    "centers_frozen": true
+  },
+  "background": {
+    "kind": "far-field spherical free/background initialization",
+    "count": 72066,
+    "center_model_units": [
+      0.4443082809448242,
+      1.2048535346984863,
+      1.6390962600708008
+    ],
+    "radius_model_units": 266.8226294511731,
+    "radius_to_scene_extent": 5.7539949357760065,
+    "point_radius_quantile": 0.995,
+    "point_radius_quantile_model_units": 88.94087648372437,
+    "point_radius_max_model_units": 110.54092139224969,
+    "camera_radius_max_model_units": 4.971768948710551,
+    "longitude_bins": 512,
+    "latitude_bins": 256,
+    "pixel_stride_at_rgb1600": 16,
+    "minimum_support": 2,
+    "centers_trainable": true,
+    "topology_trainable": true,
+    "residual_derived": false
+  },
+  "scene_extent_model_units": 46.37171781159872,
+  "initial_residual_seeding": false,
+  "online_residual_births": false
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "gaugelock.tnt_ignatius.colmap_to_mvs.v1",
+  "status": "pass",
+  "scene": "Ignatius",
+  "view_count": 263,
+  "scope": "all 263 views for MonoMVS geometry and reconstruction fitting",
+  "source": "/workspace/data/TanksAndTemples/TNT_GOF/TrainingSet/Ignatius",
+  "source_model": "/workspace/data/TanksAndTemples/TNT_GOF/TrainingSet/Ignatius/sparse/0",
+  "source_hashes": {
+    "cameras.bin": "7b2741a105b9ba8e6a77e4765c1ab1bad016c9c6a1069ab83df64aaaaadf5c2e",
+    "images.bin": "62652ae83a2765ef21a3f59facf4a8c4656660f77f10f49c8ac03f03a856f54c",
+    "points3D.bin": "3c5489eef8bf169f831939df429184c4c65fac30abbceabda9656282e225fd95"
+  },
+  "camera_models": [
+    "PINHOLE"
+  ],
+  "global_depth_range": [
+    0.5218307770205357,
+    162.9951801676956
+  ],
+  "per_view_depth_min": 0.7221570398243223,
+  "per_view_depth_max": 134.05845447344169,
+  "pairing": "top-30 sparse-COLMAP covisibility; camera-neighbor fallback",
+  "heldout_nvs_claim": false
+}

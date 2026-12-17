@@ -1,0 +1,7 @@
+numpy
+Pillow
+scipy
+tqdm
+plyfile
+opencv-python-headless
+lpips==0.1.4
